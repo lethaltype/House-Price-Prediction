@@ -1,0 +1,22 @@
+# =============================================================================
+# requirements.txt — House Price Prediction 2025
+# =============================================================================
+# Install with:  pip install -r requirements.txt
+# Python 3.9+ recommended
+# =============================================================================
+
+# Core scientific stack
+numpy>=1.24.0
+pandas>=2.0.0
+scipy>=1.11.0
+
+# Machine learning
+scikit-learn>=1.3.0
+
+# Visualisation
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Utilities
+tqdm>=4.66.0
+joblib>=1.3.0

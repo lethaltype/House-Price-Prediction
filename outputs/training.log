@@ -1,0 +1,197 @@
+2026-06-10 03:57:15 | INFO     | Train | Run ID: 20260610_035715
+2026-06-10 03:57:15 | INFO     | Train | Step 1/5 — EDA skipped (--skip-eda flag)
+2026-06-10 03:57:15 | INFO     | Preprocess | 🚀 Starting preprocessing pipeline
+2026-06-10 03:57:15 | INFO     | Preprocess | Loading raw data from: /home/claude/house-price-prediction-2025/data/raw/housing.csv
+2026-06-10 03:57:15 | INFO     | HousePricePrediction | 
+=======================================================
+2026-06-10 03:57:15 | INFO     | HousePricePrediction |   Raw Dataset
+2026-06-10 03:57:15 | INFO     | HousePricePrediction | =======================================================
+2026-06-10 03:57:15 | INFO     | HousePricePrediction |   Shape          : (1500, 16)
+2026-06-10 03:57:15 | INFO     | HousePricePrediction |   Memory usage   : 395.0 KB
+2026-06-10 03:57:15 | INFO     | HousePricePrediction |   Missing values : 128
+2026-06-10 03:57:15 | INFO     | HousePricePrediction |   Dtypes         : {dtype('int64'): np.int64(9), dtype('float64'): np.int64(4), <StringDtype(storage='python', na_value=nan)>: np.int64(3)}
+2026-06-10 03:57:15 | INFO     | HousePricePrediction | ⏱  load_raw_data completed in 0.03s
+2026-06-10 03:57:15 | INFO     | Preprocess | Handling missing values …
+2026-06-10 03:57:15 | INFO     | Preprocess | 
+             Missing Count  Missing %
+GarageCars              51       3.40
+GarageArea              40       2.67
+TotalBsmtSF             25       1.67
+LotArea                 12       0.80
+2026-06-10 03:57:15 | INFO     | Preprocess |   Imputed LotArea with median = 10427.00
+2026-06-10 03:57:15 | INFO     | Preprocess |   Imputed TotalBsmtSF with median = 1008.00
+2026-06-10 03:57:15 | INFO     | Preprocess |   Imputed GarageCars with median = 2.00
+2026-06-10 03:57:15 | INFO     | Preprocess |   Imputed GarageArea with median = 414.50
+2026-06-10 03:57:15 | INFO     | Preprocess |   ✅ Missing values after imputation: 128
+2026-06-10 03:57:15 | INFO     | HousePricePrediction | ⏱  handle_missing_values completed in 0.01s
+2026-06-10 03:57:15 | INFO     | Preprocess | Engineering new features …
+2026-06-10 03:57:15 | INFO     | Preprocess |   New features added: ['HouseAge', 'YearsSinceRemod', 'TotalSF', 'QualCondScore', 'BathPerBed', 'GaragePerCar']
+2026-06-10 03:57:15 | INFO     | HousePricePrediction | ⏱  engineer_features completed in 0.00s
+2026-06-10 03:57:15 | INFO     | Preprocess |   Outlier removal: 1 rows dropped (z > 3.5)
+2026-06-10 03:57:15 | INFO     | HousePricePrediction | ⏱  remove_outliers completed in 0.00s
+2026-06-10 03:57:15 | INFO     | Preprocess | Encoding categorical features …
+2026-06-10 03:57:15 | INFO     | Preprocess |   Shape after encoding: (1499, 37)
+2026-06-10 03:57:15 | INFO     | HousePricePrediction | ⏱  encode_categoricals completed in 0.00s
+2026-06-10 03:57:15 | INFO     | Preprocess |   💾 Processed data saved → /home/claude/house-price-prediction-2025/data/processed/housing_processed.csv
+2026-06-10 03:57:15 | INFO     | Preprocess | Splitting and scaling data …
+2026-06-10 03:57:15 | INFO     | Preprocess |   Train size : (1199, 34)
+2026-06-10 03:57:15 | INFO     | Preprocess |   Test size  : (300, 34)
+2026-06-10 03:57:15 | INFO     | HousePricePrediction | ⏱  split_and_scale completed in 0.01s
+2026-06-10 03:57:15 | INFO     | Preprocess | ✅  Preprocessing pipeline complete.
+2026-06-10 03:57:15 | INFO     | HousePricePrediction | ⏱  run_preprocessing_pipeline completed in 0.07s
+2026-06-10 03:57:15 | INFO     | ModelSelection | Running 5-fold cross-validation …
+2026-06-10 03:57:15 | INFO     | ModelSelection |   ▶  LinearRegression
+2026-06-10 03:57:27 | INFO     | Preprocess | 🚀 Starting preprocessing pipeline
+2026-06-10 03:57:27 | INFO     | Preprocess | Loading raw data from: /home/claude/house-price-prediction-2025/data/raw/housing.csv
+2026-06-10 03:57:27 | INFO     | HousePricePrediction | 
+=======================================================
+2026-06-10 03:57:27 | INFO     | HousePricePrediction |   Raw Dataset
+2026-06-10 03:57:27 | INFO     | HousePricePrediction | =======================================================
+2026-06-10 03:57:27 | INFO     | HousePricePrediction |   Shape          : (1500, 16)
+2026-06-10 03:57:27 | INFO     | HousePricePrediction |   Memory usage   : 395.0 KB
+2026-06-10 03:57:27 | INFO     | HousePricePrediction |   Missing values : 128
+2026-06-10 03:57:27 | INFO     | HousePricePrediction |   Dtypes         : {dtype('int64'): np.int64(9), dtype('float64'): np.int64(4), <StringDtype(storage='python', na_value=nan)>: np.int64(3)}
+2026-06-10 03:57:27 | INFO     | HousePricePrediction | ⏱  load_raw_data completed in 0.01s
+2026-06-10 03:57:27 | INFO     | Preprocess | Handling missing values …
+2026-06-10 03:57:27 | INFO     | Preprocess | 
+             Missing Count  Missing %
+GarageCars              51       3.40
+GarageArea              40       2.67
+TotalBsmtSF             25       1.67
+LotArea                 12       0.80
+2026-06-10 03:57:27 | INFO     | Preprocess |   Imputed LotArea with median = 10427.00
+2026-06-10 03:57:27 | INFO     | Preprocess |   Imputed TotalBsmtSF with median = 1008.00
+2026-06-10 03:57:27 | INFO     | Preprocess |   Imputed GarageCars with median = 2.00
+2026-06-10 03:57:27 | INFO     | Preprocess |   Imputed GarageArea with median = 414.50
+2026-06-10 03:57:27 | INFO     | Preprocess |   ✅ Missing values after imputation: 0
+2026-06-10 03:57:27 | INFO     | HousePricePrediction | ⏱  handle_missing_values completed in 0.01s
+2026-06-10 03:57:27 | INFO     | Preprocess | Engineering new features …
+2026-06-10 03:57:27 | INFO     | Preprocess |   New features added: ['HouseAge', 'YearsSinceRemod', 'TotalSF', 'QualCondScore', 'BathPerBed', 'GaragePerCar']
+2026-06-10 03:57:27 | INFO     | HousePricePrediction | ⏱  engineer_features completed in 0.00s
+2026-06-10 03:57:27 | INFO     | Preprocess |   Outlier removal: 1 rows dropped (z > 3.5)
+2026-06-10 03:57:27 | INFO     | HousePricePrediction | ⏱  remove_outliers completed in 0.00s
+2026-06-10 03:57:27 | INFO     | Preprocess | Encoding categorical features …
+2026-06-10 03:57:27 | INFO     | Preprocess |   Shape after encoding: (1499, 37)
+2026-06-10 03:57:27 | INFO     | HousePricePrediction | ⏱  encode_categoricals completed in 0.00s
+2026-06-10 03:57:27 | INFO     | Preprocess |   💾 Processed data saved → /home/claude/house-price-prediction-2025/data/processed/housing_processed.csv
+2026-06-10 03:57:27 | INFO     | Preprocess | Splitting and scaling data …
+2026-06-10 03:57:27 | INFO     | Preprocess |   Train size : (1199, 34)
+2026-06-10 03:57:27 | INFO     | Preprocess |   Test size  : (300, 34)
+2026-06-10 03:57:27 | INFO     | HousePricePrediction | ⏱  split_and_scale completed in 0.01s
+2026-06-10 03:57:27 | INFO     | Preprocess | ✅  Preprocessing pipeline complete.
+2026-06-10 03:57:27 | INFO     | HousePricePrediction | ⏱  run_preprocessing_pipeline completed in 0.05s
+2026-06-10 03:57:31 | INFO     | Train | Run ID: 20260610_035731
+2026-06-10 03:57:31 | INFO     | Train | Step 1/5 — EDA skipped (--skip-eda flag)
+2026-06-10 03:57:31 | INFO     | Preprocess | 🚀 Starting preprocessing pipeline
+2026-06-10 03:57:31 | INFO     | Preprocess | Loading raw data from: /home/claude/house-price-prediction-2025/data/raw/housing.csv
+2026-06-10 03:57:31 | INFO     | HousePricePrediction | 
+=======================================================
+2026-06-10 03:57:31 | INFO     | HousePricePrediction |   Raw Dataset
+2026-06-10 03:57:31 | INFO     | HousePricePrediction | =======================================================
+2026-06-10 03:57:31 | INFO     | HousePricePrediction |   Shape          : (1500, 16)
+2026-06-10 03:57:31 | INFO     | HousePricePrediction |   Memory usage   : 395.0 KB
+2026-06-10 03:57:31 | INFO     | HousePricePrediction |   Missing values : 128
+2026-06-10 03:57:31 | INFO     | HousePricePrediction |   Dtypes         : {dtype('int64'): np.int64(9), dtype('float64'): np.int64(4), <StringDtype(storage='python', na_value=nan)>: np.int64(3)}
+2026-06-10 03:57:31 | INFO     | HousePricePrediction | ⏱  load_raw_data completed in 0.01s
+2026-06-10 03:57:31 | INFO     | Preprocess | Handling missing values …
+2026-06-10 03:57:31 | INFO     | Preprocess | 
+             Missing Count  Missing %
+GarageCars              51       3.40
+GarageArea              40       2.67
+TotalBsmtSF             25       1.67
+LotArea                 12       0.80
+2026-06-10 03:57:31 | INFO     | Preprocess |   Imputed LotArea with median = 10427.00
+2026-06-10 03:57:31 | INFO     | Preprocess |   Imputed TotalBsmtSF with median = 1008.00
+2026-06-10 03:57:31 | INFO     | Preprocess |   Imputed GarageCars with median = 2.00
+2026-06-10 03:57:31 | INFO     | Preprocess |   Imputed GarageArea with median = 414.50
+2026-06-10 03:57:31 | INFO     | Preprocess |   ✅ Missing values after imputation: 0
+2026-06-10 03:57:31 | INFO     | HousePricePrediction | ⏱  handle_missing_values completed in 0.01s
+2026-06-10 03:57:31 | INFO     | Preprocess | Engineering new features …
+2026-06-10 03:57:31 | INFO     | Preprocess |   New features added: ['HouseAge', 'YearsSinceRemod', 'TotalSF', 'QualCondScore', 'BathPerBed', 'GaragePerCar']
+2026-06-10 03:57:31 | INFO     | HousePricePrediction | ⏱  engineer_features completed in 0.00s
+2026-06-10 03:57:31 | INFO     | Preprocess |   Outlier removal: 1 rows dropped (z > 3.5)
+2026-06-10 03:57:31 | INFO     | HousePricePrediction | ⏱  remove_outliers completed in 0.00s
+2026-06-10 03:57:31 | INFO     | Preprocess | Encoding categorical features …
+2026-06-10 03:57:31 | INFO     | Preprocess |   Shape after encoding: (1499, 37)
+2026-06-10 03:57:31 | INFO     | HousePricePrediction | ⏱  encode_categoricals completed in 0.00s
+2026-06-10 03:57:31 | INFO     | Preprocess |   💾 Processed data saved → /home/claude/house-price-prediction-2025/data/processed/housing_processed.csv
+2026-06-10 03:57:31 | INFO     | Preprocess | Splitting and scaling data …
+2026-06-10 03:57:31 | INFO     | Preprocess |   Train size : (1199, 34)
+2026-06-10 03:57:31 | INFO     | Preprocess |   Test size  : (300, 34)
+2026-06-10 03:57:31 | INFO     | HousePricePrediction | ⏱  split_and_scale completed in 0.01s
+2026-06-10 03:57:31 | INFO     | Preprocess | ✅  Preprocessing pipeline complete.
+2026-06-10 03:57:31 | INFO     | HousePricePrediction | ⏱  run_preprocessing_pipeline completed in 0.05s
+2026-06-10 03:57:31 | INFO     | ModelSelection | Running 5-fold cross-validation …
+2026-06-10 03:57:31 | INFO     | ModelSelection |   ▶  LinearRegression
+2026-06-10 03:57:31 | INFO     | ModelSelection |      R² = 0.8913 ± 0.0075  |  RMSE = 15,540 ± 741
+2026-06-10 03:57:31 | INFO     | ModelSelection |   ▶  RidgeRegression
+2026-06-10 03:57:31 | INFO     | ModelSelection |      R² = 0.8911 ± 0.0079  |  RMSE = 15,559 ± 801
+2026-06-10 03:57:31 | INFO     | ModelSelection |   ▶  RandomForest
+2026-06-10 03:57:37 | INFO     | ModelSelection |      R² = 0.7685 ± 0.0241  |  RMSE = 22,685 ± 1,717
+2026-06-10 03:57:37 | INFO     | HousePricePrediction | ⏱  cross_validate_models completed in 5.39s
+2026-06-10 03:57:37 | INFO     | HousePricePrediction |   📊 Plot saved → /home/claude/house-price-prediction-2025/outputs/plots/08_cv_model_comparison.png
+2026-06-10 03:57:37 | INFO     | HousePricePrediction | ⏱  plot_cv_comparison completed in 0.50s
+2026-06-10 03:57:37 | INFO     | HousePricePrediction |   📊 Plot saved → /home/claude/house-price-prediction-2025/outputs/plots/09_train_vs_cv_r2.png
+2026-06-10 03:57:37 | INFO     | HousePricePrediction | ⏱  plot_train_vs_cv_r2 completed in 0.15s
+2026-06-10 03:57:37 | INFO     | ModelSelection |   🏆 Best model selected: LinearRegression (CV R² = 0.8913)
+2026-06-10 03:57:37 | INFO     | ModelSelection | ✅  Model selection complete.
+2026-06-10 03:57:37 | INFO     | HousePricePrediction | ⏱  run_model_selection completed in 6.04s
+2026-06-10 03:57:39 | INFO     | Evaluation |   [LinearRegression]  R² = 0.8968  |  RMSE = $15,068  |  MAE = $12,076  |  MAPE = 5.1%
+2026-06-10 03:57:39 | INFO     | Evaluation |   [RidgeRegression]  R² = 0.8963  |  RMSE = $15,105  |  MAE = $12,120  |  MAPE = 5.1%
+2026-06-10 03:57:40 | INFO     | Evaluation |   [RandomForest]  R² = 0.7851  |  RMSE = $21,744  |  MAE = $17,173  |  MAPE = 7.2%
+2026-06-10 03:57:40 | INFO     | HousePricePrediction |   💾 Metrics saved → /home/claude/house-price-prediction-2025/outputs/metrics/all_model_metrics.json
+2026-06-10 03:57:40 | INFO     | Evaluation |   [LinearRegression]  R² = 0.8968  |  RMSE = $15,068  |  MAE = $12,076  |  MAPE = 5.1%
+2026-06-10 03:57:40 | INFO     | HousePricePrediction |   📊 Plot saved → /home/claude/house-price-prediction-2025/outputs/plots/10_actual_vs_predicted.png
+2026-06-10 03:57:40 | INFO     | HousePricePrediction | ⏱  plot_actual_vs_predicted completed in 0.28s
+2026-06-10 03:57:41 | INFO     | HousePricePrediction |   📊 Plot saved → /home/claude/house-price-prediction-2025/outputs/plots/11_residuals.png
+2026-06-10 03:57:41 | INFO     | HousePricePrediction | ⏱  plot_residuals completed in 0.37s
+2026-06-10 03:57:41 | INFO     | HousePricePrediction |   📊 Plot saved → /home/claude/house-price-prediction-2025/outputs/plots/12_feature_importance.png
+2026-06-10 03:57:41 | INFO     | HousePricePrediction | ⏱  plot_feature_importance completed in 0.23s
+2026-06-10 03:57:41 | INFO     | HousePricePrediction |   📊 Plot saved → /home/claude/house-price-prediction-2025/outputs/plots/13_error_distribution.png
+2026-06-10 03:57:41 | INFO     | HousePricePrediction | ⏱  plot_error_distribution completed in 0.23s
+2026-06-10 03:57:41 | INFO     | HousePricePrediction |   📊 Plot saved → /home/claude/house-price-prediction-2025/outputs/plots/14_prediction_confidence.png
+2026-06-10 03:57:41 | INFO     | HousePricePrediction | ⏱  plot_prediction_confidence completed in 0.22s
+2026-06-10 03:57:41 | INFO     | HousePricePrediction |   💾 Metrics saved → /home/claude/house-price-prediction-2025/outputs/metrics/best_model_metrics.json
+2026-06-10 03:57:41 | INFO     | Evaluation | ✅  Evaluation complete. All plots saved.
+2026-06-10 03:57:41 | INFO     | HousePricePrediction | ⏱  run_full_evaluation completed in 1.32s
+2026-06-10 03:57:41 | INFO     | SaveModel |   💾 Model saved   → /home/claude/house-price-prediction-2025/models/best_model.pkl
+2026-06-10 03:57:41 | INFO     | SaveModel |   💾 Scaler saved  → /home/claude/house-price-prediction-2025/models/scaler.pkl
+2026-06-10 03:57:41 | INFO     | SaveModel |   💾 Features saved → /home/claude/house-price-prediction-2025/models/feature_names.pkl
+2026-06-10 03:57:41 | INFO     | SaveModel |   📋 Model card    → /home/claude/house-price-prediction-2025/outputs/metrics/model_card.json
+2026-06-10 03:57:41 | INFO     | HousePricePrediction | ⏱  save_model completed in 0.00s
+2026-06-10 03:57:41 | INFO     | Train |   Best Model : LinearRegression
+2026-06-10 03:57:41 | INFO     | Train |   Test R²    : 0.8968
+2026-06-10 03:57:41 | INFO     | Train |   Test RMSE  : $15,068
+2026-06-10 03:57:41 | INFO     | Train |   Test MAE   : $12,076
+2026-06-10 03:57:41 | INFO     | Train |   Test MAPE  : 5.1%
+2026-06-10 03:57:41 | INFO     | Train |   Wall time  : 10.0s
+2026-06-10 03:57:41 | INFO     | Train |   Run  python predict.py  to make predictions on new data.
+2026-06-10 03:57:45 | INFO     | SaveModel |   ✅ Model loaded   ← /home/claude/house-price-prediction-2025/models/best_model.pkl  [LinearRegression]
+2026-06-10 03:57:45 | INFO     | SaveModel |   ✅ Scaler loaded  ← /home/claude/house-price-prediction-2025/models/scaler.pkl
+2026-06-10 03:57:45 | INFO     | SaveModel |   ✅ Features loaded ← /home/claude/house-price-prediction-2025/models/feature_names.pkl  [34 features]
+2026-06-10 03:57:45 | INFO     | HousePricePrediction | ⏱  load_model completed in 0.75s
+2026-06-10 04:02:49 | INFO     | SaveModel |   ✅ Model loaded   ← /home/claude/house-price-prediction-2025/models/best_model.pkl  [LinearRegression]
+2026-06-10 04:02:49 | INFO     | SaveModel |   ✅ Scaler loaded  ← /home/claude/house-price-prediction-2025/models/scaler.pkl
+2026-06-10 04:02:49 | INFO     | SaveModel |   ✅ Features loaded ← /home/claude/house-price-prediction-2025/models/feature_names.pkl  [34 features]
+2026-06-10 04:02:49 | INFO     | HousePricePrediction | ⏱  load_model completed in 0.78s
+2026-06-10 04:04:09 | INFO     | EDA | 🔍 Starting EDA …
+2026-06-10 04:04:09 | INFO     | EDA | Loading data from /home/claude/house-price-prediction-2025/data/raw/housing.csv
+2026-06-10 04:04:09 | INFO     | HousePricePrediction | ⏱  load_data completed in 0.00s
+2026-06-10 04:04:10 | INFO     | HousePricePrediction | ⏱  print_statistical_summary completed in 0.03s
+2026-06-10 04:04:10 | INFO     | HousePricePrediction |   📊 Plot saved → /home/claude/house-price-prediction-2025/outputs/plots/01_target_distribution.png
+2026-06-10 04:04:10 | INFO     | EDA |   Target distribution plot saved.
+2026-06-10 04:04:10 | INFO     | HousePricePrediction | ⏱  plot_target_distribution completed in 0.57s
+2026-06-10 04:04:10 | INFO     | HousePricePrediction |   📊 Plot saved → /home/claude/house-price-prediction-2025/outputs/plots/02_missing_values.png
+2026-06-10 04:04:10 | INFO     | HousePricePrediction | ⏱  plot_missing_values completed in 0.15s
+2026-06-10 04:04:11 | INFO     | HousePricePrediction |   📊 Plot saved → /home/claude/house-price-prediction-2025/outputs/plots/03_correlation_heatmap.png
+2026-06-10 04:04:11 | INFO     | HousePricePrediction | ⏱  plot_correlation_heatmap completed in 0.35s
+2026-06-10 04:04:11 | INFO     | HousePricePrediction |   📊 Plot saved → /home/claude/house-price-prediction-2025/outputs/plots/04_top_correlations.png
+2026-06-10 04:04:11 | INFO     | HousePricePrediction | ⏱  plot_top_correlations completed in 0.26s
+2026-06-10 04:04:11 | INFO     | HousePricePrediction |   📊 Plot saved → /home/claude/house-price-prediction-2025/outputs/plots/05_scatter_vs_target.png
+2026-06-10 04:04:11 | INFO     | HousePricePrediction | ⏱  plot_scatter_vs_target completed in 0.51s
+2026-06-10 04:04:12 | INFO     | HousePricePrediction |   📊 Plot saved → /home/claude/house-price-prediction-2025/outputs/plots/06_categorical_boxplots.png
+2026-06-10 04:04:12 | INFO     | HousePricePrediction | ⏱  plot_categorical_boxplots completed in 0.47s
+2026-06-10 04:04:12 | INFO     | HousePricePrediction |   📊 Plot saved → /home/claude/house-price-prediction-2025/outputs/plots/07_price_by_year.png
+2026-06-10 04:04:12 | INFO     | HousePricePrediction | ⏱  plot_price_per_year completed in 0.15s
+2026-06-10 04:04:12 | INFO     | EDA | ✅  EDA complete. All plots saved to outputs/plots/
+2026-06-10 04:04:12 | INFO     | HousePricePrediction | ⏱  run_eda completed in 2.48s
